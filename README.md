@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI%2FML+Data+Engineer;Deep+Learning+%26+XAI+Researcher;Federated+Learning+Enthusiast;Building+Edge-Deployable+AI+Solutions)](https://git.io/typing-svg)
 
 🎓 **B.Tech in Electronics & Communication Engineering** · *SASTRA Deemed University*  
-🔬 Passionate about solving real-world challenges through research-driven, distributed Deep Learning systems.
+🔬 Passionate about solving real-world challenges through research-driven, distributed Deep Learning system.
 
 ---
 

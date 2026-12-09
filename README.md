@@ -105,14 +105,13 @@
 ## 📈 Activity & GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=letmebesai&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=A9B1D6&bg_color=1A1B27&count_private=true&include_all_commits=true" width="495" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=letmebesai&theme=tokyonight&hide_border=true&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A9B1D6&dates=A9B1D6&background=1A1B27" width="495" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=letmebesai&bg_color=1A1B27&color=A9B1D6&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+  <img src="https://ghchart.rshah.org/38BDF8/letmebesai" width="850" alt="GitHub Contributions Chart" />
 </div>
 
 ---

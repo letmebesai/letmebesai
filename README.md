@@ -111,7 +111,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/letmebesai" width="850" alt="GitHub Contributions Chart" />
+  <img src="https://ghchart.rshah.org/38BDF8/letmebesai" width="1000" alt="GitHub Contributions Chart" />
 </div>
 
 ---

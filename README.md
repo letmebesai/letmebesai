@@ -3,7 +3,7 @@
 <!-- ================= HEADER & BIT-ART AVATAR ================= -->
 <!-- Replace the img src below with your generated 8-bit / pixel-art SVG or PNG stored in your repo (e.g., ./assets/avatar-8bit.png) -->
 <div align="center">
-  <img src="./profile-card.svg" width="100%" alt="Sai Srinivas — Data AI Engineer Profile Card" />
+  <img src="./profile-card-3.svg" width="100%" alt="Sai Srinivas — Data AI Engineer Profile Card" />
 </div>
 
 <br/>

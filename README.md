@@ -8,12 +8,6 @@
 
 <br/>
 
-<div align="center">
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://substack.com/@letmebesai"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" /></a>
-  <a href="https://github.com/letmebesai"><img src="https://img.shields.io/github/followers/letmebesai?label=Follow&style=for-the-badge&color=38BDF8&labelColor=0B1120&logo=github" /></a>
-</div>
-
 # 💫 Hey there, I'm Sai Srinivas! 👋
 
 ### **Data AI Engineer** · *Researcher & Systems Builder*

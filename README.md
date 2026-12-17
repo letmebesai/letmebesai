@@ -25,7 +25,7 @@
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-srinivas-chintapenta-2b74aa1b3/)
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@letmebesai)
 [![GitHub Followers](https://img.shields.io/github/followers/letmebesai?label=Follow&style=for-the-badge&color=38BDF8&labelColor=1A1B27&logo=github)](https://github.com/letmebesai)
 [![Profile Views](https://komarev.com/ghpvc/?username=letmebesai&label=Profile%20Views&color=38BDF8&style=for-the-badge)](https://github.com/letmebesai)

@@ -10,7 +10,7 @@
 
 # 💫 Hey there, I'm Sai Srinivas! 👋
 
-### **Data AI Engineer** · *Researcher & Systems Builder*
+### **Data-AI Engineer** · *Researcher & Systems Builder*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Data+AI+Engineer;Deep+Learning+%26+Agentic+AI+Researcher;Data+Science;Scaling+High-Throughput+ML+%26+Data+Pipelines)](https://git.io/typing-svg)
 

@@ -116,16 +116,17 @@
 
 ---
 
+
 ## 📈 Activity & GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=letmebesai&theme=tokyonight&hide_border=true&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A9B1D6&dates=A9B1D6&background=1A1B27" width="495" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=letmebesai&theme=tokyonight&hide_border=true&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A9B1D6&dates=A9B1D6&background=1A1B27&v=20261230" width="495" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=letmebesai&bg_color=1A1B27&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="90%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=letmebesai&bg_color=1A1B27&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&v=20261230" width="90%" alt="GitHub Activity Graph" />
 </div>
 
 ---
@@ -135,3 +136,4 @@
 ⭐ *Open to collaborations on research projects, open-source AI, data engineering, and edge ML pipelines.*
 
 </div>
+

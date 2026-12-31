@@ -119,8 +119,9 @@
 
 ## 📈 Activity & GitHub Analytics
 
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=letmebesai&theme=tokyonight&hide_border=true&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A9B1D6&dates=A9B1D6&background=1A1B27&v=20261230" width="500" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=letmebesai&theme=tokyonight&hide_border=true&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A9B1D6&dates=A9B1D6&background=1A1B27&v=20261231" width="500" alt="GitHub Streak" />
 </div>
 
 <br/>
